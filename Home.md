@@ -8,11 +8,6 @@
 
 - JSON
 
-## Authorization
-
-- Each user has a single API key. We'll generate it, save it in the user record, and save it on each client.
-- HTTP requests are authorized with the header `Authorization: Bearer {API key}`.
-
 ## POST /users/{userId}/measurements/rr_intervals
 
 Add one or more heart RR Interval measurements.
@@ -59,7 +54,7 @@ Examples:
 
 ```
 
-## Authorization
+## Authorization (not implemented yet)
 
 - Each user has a single API key. We'll generate it, save it in the user record, and save it on each client.
 - HTTP requests are authorized with the header `Authorization: Bearer {API key}`.
