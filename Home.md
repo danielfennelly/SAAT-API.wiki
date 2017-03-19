@@ -10,18 +10,14 @@
 
 ## POST /users/{userId}/measurements/rr_intervals
 
-Add one or more heart RR Interval measurements.
+Add one heart RR Interval measurement.
 
 ```
-[
-  {
+{
     mobileTime: timestamp,
     batchIndex: number, // Collecting measurements returns a batch of several RRIntervals, and this is the index within a single batch.
     value: number, // uint16
-  },
-  { /* record 2 */ },
-  ...
-]
+  }
 ```
 
 ## POST /users/{userId}/measurements/activation
@@ -53,6 +49,23 @@ Examples:
 }
 
 ```
+
+## POST /users/{userId}/measurements/rr_intervals 
+
+Add multiple heart RR Interval measurements. (not implemented yet)
+
+```
+[
+  {
+    mobileTime: timestamp,
+    batchIndex: number, // Collecting measurements returns a batch of several RRIntervals, and this is the index within a single batch.
+    value: number, // uint16
+  },
+  { /* record 2 */ },
+  ...
+]
+```
+
 
 ## Authorization (not implemented yet)
 
